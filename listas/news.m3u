@@ -38,6 +38,20 @@ https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/a3.mp
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="Int. Europa" tvg-name="TV Canaria Net",TV Canaria Net
 https://d2q93scm3qt8zp.cloudfront.net/index-events.m3u8
 
+# La 1 - fuente alternativa - HD
+#EXTINF:-1 tvg-id="La1.es" group-title="Noticias",La 1
+https://dh6vo1bovy43s.cloudfront.net/La_1_ES.m3u8
+
+# CNN - HLS - comprobado técnicamente el 27/11/2026
+#EXTINF:-1 tvg-id="CNN.us" group-title="Noticias",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+
+# Euronews - señal en español
+#EXTINF:-1 tvg-id="Euronews.es" group-title="Noticias",Euronews Español
+https://39997b2f529e4793961899e546833a75.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-es_EuroNewsLive/playlist.m3u8
+
+
+
 # ===== INTERNACIONALES EN ESPAÑOL =====
 #EXTINF:-1 tvg-id="France24Espanol.fr" group-title="Noticias",France 24 Español
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
