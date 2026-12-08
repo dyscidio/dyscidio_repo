@@ -106,6 +106,10 @@ https://streamvideol1.luxnet.ua/news24/news24.stream/playlist.m3u8
 
 # PRUEBAS #
 
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us" group-title="Noticias",LiveNOW from FOX
+https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
+
+
 #EXTINF:-1 tvg-id="FoxNewsChannel.us" group-title="Noticias",Fox News USA
 https://tvsen6.aynaott.com/foxnews/index.m3u8
 
