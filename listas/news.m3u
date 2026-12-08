@@ -57,9 +57,6 @@ https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
 # #EXTINF:-1 tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="Int. Europa" tvg-name="TV Canaria Net",TV Canaria Net
 # https://d2q93scm3qt8zp.cloudfront.net/index-events.m3u8
 
-#EXTINF:-1 tvg-id="24HorasCanarias.es@SD" group-title="Canarias",24 Horas Canarias
-https://ztnr.rtve.es/ztnr/5473142.m3u8
-
 # ===== INTERNACIONALES EN ESPAÑOL =====
 #EXTINF:-1 tvg-id="France24Espanol.fr" group-title="Noticias",France 24 Español
 https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
