@@ -106,6 +106,12 @@ https://streamvideol1.luxnet.ua/news24/news24.stream/playlist.m3u8
 
 # PRUEBAS #
 
+#EXTINF:-1 tvg-id="FoxNewsChannel.us" group-title="Noticias",Fox News USA
+https://tvsen6.aynaott.com/foxnews/index.m3u8
+
+#EXTINF:-1 tvg-id="FoxNewsChannel.us" group-title="Noticias",Fox News USA 2
+https://p14.usnlive.com/stream/foxnews.m3u8
+
 #EXTINF:-1 tvg-id="FoxNewsChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" group-title="News",Fox News Channel (1080p)
 https://tvsen6.aynaott.com/foxnews/index.m3u8
 
