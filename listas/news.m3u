@@ -39,21 +39,26 @@ https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/la2.m
 #EXTINF:0,Antena 3
 https://cdn.jsdelivr.net/gh/FreakinGuns/listacanalestdtiptv@main/manifests/a3.mpd
 
-#EXTINF:-1 tvg-id="TEF.es" group-title="Baleares",TEF Ibiza
+
+
+# #EXTINF:-1 tvg-id="TEF.es" group-title="Baleares",TEF Ibiza
 https://5940924978228.streamlock.net/EIVISSA_1/EIVISSA_1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="IB3.es" group-title="Baleares",IB3
+# #EXTINF:-1 tvg-id="IB3.es" group-title="Baleares",IB3
 https://ib3live.ib3tv.com/IB3LIVE/IB3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MirameTV.TV" group-title="Canarias",Mírame TV
+# #EXTINF:-1 tvg-id="MirameTV.TV" group-title="Canarias",Mírame TV
 https://bit.controlstreams.com:5443/LiveApp/streams/mirametv.m3u8
 
-#EXTINF:-1 tvg-id="Canarias.sp" group-title="Canarias",Televisión Canaria
+# #EXTINF:-1 tvg-id="Canarias.sp" group-title="Canarias",Televisión Canaria
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="Int. Europa" tvg-name="TV Canaria Net",TV Canaria Net
-https://d2q93scm3qt8zp.cloudfront.net/index-events.m3u8
+# Repetido funcional 
+# #EXTINF:-1 tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="Int. Europa" tvg-name="TV Canaria Net",TV Canaria Net
+# https://d2q93scm3qt8zp.cloudfront.net/index-events.m3u8
 
+#EXTINF:-1 tvg-id="24HorasCanarias.es@SD" group-title="Canarias",24 Horas Canarias
+https://ztnr.rtve.es/ztnr/5473142.m3u8
 
 # ===== INTERNACIONALES EN ESPAÑOL =====
 #EXTINF:-1 tvg-id="France24Espanol.fr" group-title="Noticias",France 24 Español
