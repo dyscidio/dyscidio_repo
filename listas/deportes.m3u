@@ -1,0 +1,39 @@
+#EXTM3U
+
+# --- ESPN ---
+#EXTINF:-1 group-title="ESPN",ESPN HD
+http://181.225.96.102:8000/play/a06g/index.m3u8
+#EXTINF:-1 group-title="ESPN",ESPN 2 HD
+http://181.225.96.102:8000/play/a06l/index.m3u8
+#EXTINF:-1 group-title="ESPN",ESPN 3 HD
+http://181.225.96.102:8000/play/a06e/index.m3u8
+#EXTINF:-1 group-title="ESPN",ESPN 4 HD
+http://181.225.96.102:8000/play/a075/index.m3u8
+#EXTINF:-1 group-title="ESPN",ESPN 5 HD
+http://181.225.96.102:8000/play/a069/index.m3u8
+#EXTINF:-1 group-title="ESPN",ESPN 6 HD
+http://181.225.96.102:8000/play/a062/index.m3u8
+#EXTINF:-1 group-title="ESPN",ESPN 7 HD
+http://181.225.96.102:8000/play/a06z/index.m3u8
+#EXTINF:-1 group-title="ESPN",ESPN Premium HD
+http://181.225.96.102:8000/play/a06q/index.m3u8
+
+# --- Otros deportes ---
+#EXTINF:-1 group-title="Deportes",Sports One
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 group-title="Deportes",Bahrain Sports Two
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 group-title="Deportes",Esport3
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 group-title="Deportes",Sports Stream 263
+https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
+#EXTINF:-1 group-title="Deportes",Astrakhan Rusport HD
+https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
+#EXTINF:-1 group-title="Deportes",Sports Live
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 group-title="Deportes",CBS Sports Stream
+https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
+#EXTINF:-1 group-title="Deportes",Africa 24 Sport
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+#EXTINF:-1 group-title="Deportes",Kanal 15
+https://kanal75xto-llhls.akamaized.net/live/Data/atg-kanal-15-02a-rr/HLS-Legacy-HL/atg-kanal-15-02a-rr.m3u8 -
